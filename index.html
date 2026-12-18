@@ -152,6 +152,42 @@
               </td>
             </tr>
             <!-- PAPERS:END -->
+          </tbody></table>
+
+          <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
+            <tr>
+              <td style="padding-top:60px">
+                <h2>Software</h2>
+              </td>
+            </tr>
+          </tbody></table>
+
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+            <tr onmouseout="sw1_stop()" onmouseover="sw1_start()">
+              <td style="padding-left:20px; padding-bottom:20px; width:25%;vertical-align:middle">
+                <div class="one">
+                  <div class="two" id='sw1_image'><img src='images/spinlab_kspace.png' width='160'></div>
+                  <img src='images/spinlab_spins.png' width='160'>
+                </div>
+                <script type="text/javascript">
+                  function sw1_start() { document.getElementById("sw1_image").style.opacity = "1"; }
+                  function sw1_stop() { document.getElementById("sw1_image").style.opacity = "0"; }
+                  sw1_stop()
+                </script>
+              </td>
+              <td style="padding-left:20px;width:75%;vertical-align:middle">
+                <span class="papertitle">SpinLab: From Spins to k-space</span>
+                <br>
+                <strong>Jinghang Li</strong>
+                <br> <br>
+                <em>Interactive MRI simulator, 2026</em>
+                <br>
+                <a href="https://jinghangli98.github.io/spinlab/">launch</a> / <a href="https://github.com/jinghangli98/spinlab">code</a>
+                <p>A browser-based MRI simulator that traces a proton ensemble through a 2D gradient-echo sequence: gradient encoding, complex signal sampling, k-space filling, and Fourier reconstruction, with a GRAPPA demo. Runs entirely in the browser with nothing to install.</p>
+              </td>
+            </tr>
+          </tbody></table>
 
           
           <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
