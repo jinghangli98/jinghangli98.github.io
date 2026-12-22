@@ -130,6 +130,15 @@ h2 {
   -webkit-transition: opacity .2s ease-in-out;
 }
 
+.mri-recon .fade {
+  opacity: 0;
+}
+
+.mri-recon:hover .fade,
+.mri-recon:focus-within .fade {
+  opacity: 1;
+}
+
 span.highlight {
   background-color: #ffffd0;
 }
